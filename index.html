@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>079蒋奇峰</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+        }
+        .bb{
+            width: 800px;
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .yijiliebiao{
+            width: 250px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .yijiliebiao>li{
+            background-color: #f4d67c;
+            width: 100%;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin: 5px 0;
+            position: relative;
+        }
+        .erjisb{
+            position: absolute;
+            left: 270px;
+            width: 500px;
+            height: 100%;
+        }
+        .erjiliebiao{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .erjiliebiao>li{
+            background-color: #ce2828;
+            margin: 10px 0;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .yijiliebiao > li:hover .erjiliebiao {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="bb">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="">大逃杀FPS </a>
+                <div class="erjisb">
+                    <ul class="erjiliebiao">
+                        <li>PUBG</li>
+                        <li>堡垒之夜</li>
+                        <li>Dying Light: Bad Blood</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">团队竞技FPS</a>
+                <div class="erjisb">
+                    <ul class="erjiliebiao">
+                        <li>CS:GO</li>
+                        <li>彩虹六号</li>
+                        <li>Valorant</li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">科幻射击FPS</a>
+                <div class="erjisb">
+                    <ul class="erjiliebiao">
+                        <li>光环</span></li>
+                        <li>DOOM</li>
+                        <li>幽灵行动</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
